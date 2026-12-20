@@ -2,6 +2,17 @@
 
 All notable official APK releases for **Cabina Play** (`com.car.cabinaplay`) are documented here.
 
+## [1.1] - 2026-12-20
+
+### Added
+- Added direct **WhatsApp Business** and **phone call** support options across in-app support, upgrade, and update screens (with automatic clipboard fallback).
+- Updated support contact details to include WhatsApp Business, phone (`+91 7990575929`), and email (`support@cabinaplay.com`).
+
+### Verification
+- Version: `1.1` (`versionCode 2`)
+- File: `cabina-play-release.apk` (`5,446,575` bytes)
+- SHA-256: `36CEAED0CBEFC1D081182330D126252156FF0CBFF2011DC52198C7599F5DEA25`
+
 ## [1.0] - 2026-12-20
 
 ### Added

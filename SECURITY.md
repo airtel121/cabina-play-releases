@@ -21,9 +21,9 @@ Compare the hash of the downloaded `cabina-play-release.apk` against [`SHA256SUM
   sha256sum cabina-play-release.apk
   ```
 
-Expected SHA-256 for **v1.0**:
+Expected SHA-256 for **v1.1** (`versionCode 2`):
 ```text
-63CCAE167B3BDD6482AB2D78C2CA5295C305F0C1D15C124275FDA156FFE0315D
+36CEAED0CBEFC1D081182330D126252156FF0CBFF2011DC52198C7599F5DEA25
 ```
 
 ## Reporting Security Issues
