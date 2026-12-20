@@ -1,0 +1,21 @@
+# Release binaries are uploaded as GitHub Release assets, not committed to git
+*.apk
+*.aab
+*.dm
+*.idsig
+
+# Never commit signing keys, credentials, or local config
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env
+.env.*
+local.properties
+google-services.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
