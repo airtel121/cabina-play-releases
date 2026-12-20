@@ -13,7 +13,9 @@ All notable official APK releases for **Cabina Play** (`com.car.cabinaplay`) are
 
 ### Fixed & Improved
 - Stabilized Android Auto surface resizing, DPI change handling, viewport reflow, and HTML5 fullscreen teardown.
+- Improved real-time 2-device license synchronization across phone and Android Auto.
+- Added in-app update support and resolved critical stability bugs.
 
 ### Verification
-- File: `cabina-play-release.apk` (`5,429,747` bytes)
-- SHA-256: `0C63A95610D6B7314F846651053301014BE12FD485E4669D4CA3C8E39DC520B7`
+- File: `cabina-play-release.apk` (`5,446,579` bytes)
+- SHA-256: `63CCAE167B3BDD6482AB2D78C2CA5295C305F0C1D15C124275FDA156FFE0315D`

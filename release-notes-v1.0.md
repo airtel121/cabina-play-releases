@@ -6,14 +6,16 @@ Official signed release APK for **Cabina Play** — widescreen in-car video hub 
 - **Package ID:** `com.car.cabinaplay`
 - **Version:** `1.0` (`versionCode 1`)
 - **Minimum Android:** Android 7.0+ (`minSdk 24`)
-- **File:** `cabina-play-release.apk` (5.18 MB / `5,429,747` bytes)
-- **SHA-256:** `0C63A95610D6B7314F846651053301014BE12FD485E4669D4CA3C8E39DC520B7`
+- **File:** `cabina-play-release.apk` (5.19 MB / `5,446,579` bytes)
+- **SHA-256:** `63CCAE167B3BDD6482AB2D78C2CA5295C305F0C1D15C124275FDA156FFE0315D`
 
 ### What's Included
 - Widescreen Android Auto theater & phone dashboard with **Fill Screen**, **Cinema 21:9**, and **Original 16:9** framing modes.
 - Built-in support for YouTube, JioHotstar, SonyLIV, Netflix, ZEE5, custom HTTPS sources, and local video files.
 - Automatic desktop mode detection for web sources (including JioHotstar & SonyLIV).
 - Stabilized Android Auto surface resizing, DPI change handling, viewport reflow, and fullscreen teardown.
+- Improved real-time 2-device license synchronization across phone and Android Auto.
+- Added in-app update support and resolved critical stability bugs.
 - 3-day free trial with optional ₹999 lifetime Pro upgrade inside the app.
 
 ### Install Note (Android Auto)
