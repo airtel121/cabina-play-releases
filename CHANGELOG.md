@@ -2,6 +2,21 @@
 
 All notable official APK releases for **Cabina Play** (`com.car.cabinaplay`) are documented here.
 
+## [1.2] - 2026-12-30
+
+### Added & Improved
+- Redesigned Android Auto theater HUD into a right-edge auto-hiding handle with a scrollable 2-column floating control pod, centered `"Skipping ad…"` status indicator, and edge-to-edge full-bleed playback.
+- Added ambient gradient dashboard backdrop, translucent side rail, visible-area inset handling, and an ActionStrip aspect preset toggle with Back navigation support.
+- Improved Android Auto surface recovery and YouTube ad-skip playback resume/auto-play behavior.
+- Synced WebView User-Agent and Client Hints with the installed Chromium version and enabled desktop mode for Netflix.
+- Switched default aspect framing mode to **Custom Zoom**.
+- Improved direct APK installation and update flow with KingInstaller / AAEnabler helper detection and guidance.
+
+### Verification
+- Version: `1.2` (`versionCode 3`, direct release)
+- File: `cabina-play-release.apk` (`5,495,444` bytes)
+- SHA-256: `C906E60E868C7D03C6ABB1F88B69C906C16651125F1F2950C8A03B0F41F0DD31`
+
 ## [1.1] - 2026-12-20
 
 ### Added

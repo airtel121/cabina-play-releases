@@ -7,17 +7,17 @@ Official public release repository for **Cabina Play** — a widescreen in-car v
 
 ---
 
-## Latest Release — `v1.1`
+## Latest Release — `v1.2`
 
 | Field | Value |
 | --- | --- |
-| **Version** | `1.1` (`versionCode 2`) |
+| **Version** | `1.2` (`versionCode 3`) |
 | **Package ID** | `com.car.cabinaplay` |
 | **Minimum Android** | Android 7.0+ (`minSdk 24`) |
 | **File Name** | `cabina-play-release.apk` |
-| **File Size** | ~5.19 MB (`5,446,575` bytes) |
+| **File Size** | ~5.24 MB (`5,495,444` bytes) |
 | **Trial & Pricing** | 3-day free trial · ₹999 one-time lifetime Pro offer |
-| **SHA-256** | `36CEAED0CBEFC1D081182330D126252156FF0CBFF2011DC52198C7599F5DEA25` |
+| **SHA-256** | `C906E60E868C7D03C6ABB1F88B69C906C16651125F1F2950C8A03B0F41F0DD31` |
 
 ### Direct Download
 
